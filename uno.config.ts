@@ -1,13 +1,12 @@
 import {
   defineConfig,
   presetIcons,
-  presetWind,
-  presetTypography,
+  presetWind3,
 } from 'unocss';
 
 export default defineConfig({
   presets: [
-    presetWind(),
+    presetWind3(),
     presetIcons({
       collections: {
         logos: () =>
@@ -16,6 +15,5 @@ export default defineConfig({
           import('@iconify-json/mdi/icons.json').then((l) => l.default),
       },
     }),
-    presetTypography(),
   ],
 });

@@ -7,7 +7,6 @@ tags:
   - design-systems
 imgUrl: '../../assets/project-gestalt.png'
 description: My work at the Pinterest Design System team creating assets, training and documentation to support teams on designing experiences that inspire people to create the life they love. 
-layout: '../../layouts/BlogPost.astro'
 ---
 
 # Gestalt @ Pinterest

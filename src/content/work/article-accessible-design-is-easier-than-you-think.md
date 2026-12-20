@@ -7,7 +7,6 @@ tags:
   - design-systems
 imgUrl: '../../assets/article-accessible-design-is-easier-than-you-think.png'
 description: A Pinterest Design Blog article I wrote to provide easy-to-follow steps to include accessibility as part of the design process.
-layout: '../../layouts/BlogPost.astro'
 link: https://medium.com/pinterest-studio/accessible-design-is-easier-than-you-think-29c1d3200d87
 ---
 

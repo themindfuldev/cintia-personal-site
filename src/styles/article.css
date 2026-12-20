@@ -1,0 +1,102 @@
+/* Text styles for project, article and talk pages. */
+.article {
+  --article-body: #334155;
+  --article-strong: #0f172a;
+  --article-marker: #94a3b8;
+  --article-muted: #64748b;
+  --article-border: #e2e8f0;
+  --article-soft: #f1f5f9;
+}
+
+@media (min-width: 768px) {
+  .article {
+    color: var(--article-body);
+    max-width: 65ch;
+  }
+}
+
+.article :where(h1, h2, h3, h4, h5, h6) {
+  color: var(--article-strong);
+  font-weight: 600;
+  line-height: 1.25;
+}
+.article :where(a) {
+  color: var(--article-strong);
+  text-decoration: underline;
+  font-weight: 500;
+}
+.article :where(p, ul, ol, pre) {
+  margin: 1em 0;
+  line-height: 1.75;
+}
+.article :where(blockquote) {
+  margin: 1em 0;
+  padding-left: 1em;
+  font-style: italic;
+  border-left: 0.25em solid var(--article-border);
+}
+.article :where(h1) {
+  margin: 1rem 0;
+  font-size: 2.25em;
+}
+.article :where(h2) {
+  margin: 1.75em 0 0.5em;
+  font-size: 1.75em;
+}
+.article :where(h3) {
+  margin: 1.5em 0 0.5em;
+  font-size: 1.375em;
+}
+.article :where(h4) {
+  margin: 1em 0;
+  font-size: 1.125em;
+}
+.article :where(img, video) {
+  max-width: 100%;
+}
+.article :where(figure, picture) {
+  margin: 1em 0;
+}
+.article :where(figcaption) {
+  color: var(--article-muted);
+  font-size: 0.875em;
+}
+.article :where(code) {
+  color: var(--article-strong);
+  font-size: 0.875em;
+  font-weight: 600;
+}
+.article :where(pre) {
+  padding: 1.25rem 1.5rem;
+  overflow-x: auto;
+  border-radius: 0.375rem;
+}
+.article :where(ol, ul) {
+  padding-left: 1.25em;
+}
+.article :where(ol) {
+  list-style-type: decimal;
+}
+.article :where(ul) {
+  list-style-type: disc;
+}
+.article :where(li)::marker {
+  color: var(--article-marker);
+}
+.article :where(hr) {
+  margin: 2em 0;
+  border: 1px solid var(--article-border);
+}
+.article :where(table) {
+  display: block;
+  margin: 1em 0;
+  border-collapse: collapse;
+  overflow-x: auto;
+}
+.article :where(tr):nth-child(2n) {
+  background: var(--article-soft);
+}
+.article :where(td, th) {
+  border: 1px solid var(--article-border);
+  padding: 0.625em 1em;
+}

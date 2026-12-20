@@ -8,7 +8,6 @@ tags:
   - ux-research
 imgUrl: '../../assets/project-accessibility-design.png'
 description: A little bit of my current work leading accessibility efforts and contributing for a more inclusive product. 
-layout: '../../layouts/BlogPost.astro'
 ---
 
 # Accessibility Design @ Pinterest 

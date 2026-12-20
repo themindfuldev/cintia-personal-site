@@ -7,7 +7,6 @@ tags:
   - design-systems
 imgUrl: '../../assets/article-accessibility-in-design-systems.png'
 description: I wrote this article for Supernova to share my documentation approach to help develop an accessibility mindset that can be scaled effectively through design systems.
-layout: '../../layouts/BlogPost.astro'
 link: https://www.supernova.io/blog/accessibility-in-design-systems-a-comprehensive-approach-through-documentation-and-assets
 ---
 

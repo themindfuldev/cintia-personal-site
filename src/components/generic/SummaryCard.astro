@@ -1,5 +1,5 @@
 ---
-import { Card } from '@eliancodes/brutal-ui';
+import Card from '@components/ui/Card.astro';
 import { Image } from 'astro:assets';
 
 interface Props {
@@ -20,7 +20,7 @@ const { title, imgSrc, imgAlt = '', imgFit = 'cover', description } = Astro.prop
       src={imgSrc}
       alt={imgAlt}
       width={800}
-      height={400}
+      height={Math.round((800 * imgSrc.height) / imgSrc.width)}
       class:list={[
         'rounded h-full w-full object-contain',
         imgFit === 'cover' && 'lg:object-cover',
