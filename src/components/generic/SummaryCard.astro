@@ -8,13 +8,14 @@ interface Props {
   imgAlt?: string;
   imgFit?: 'cover' | 'contain';
   description: string;
+  headingTag?: 'h2' | 'h3';
 }
 
-const { title, imgSrc, imgAlt = '', imgFit = 'cover', description } = Astro.props;
+const { title, imgSrc, imgAlt = '', imgFit = 'cover', description, headingTag: Heading = 'h3' } = Astro.props;
 ---
 
 <Card color='white'>
-  <h3 class='poppins text-lg md:text-xl'>{title}</h3>
+  <Heading class='poppins text-lg md:text-xl'>{title}</Heading>
   <div class='rounded-lg border-3 border-black my-4 h-56'>
     <Image
       src={imgSrc}

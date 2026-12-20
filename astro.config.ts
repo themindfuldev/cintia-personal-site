@@ -2,6 +2,7 @@ import { defineConfig } from 'astro/config';
 import { unified } from '@astrojs/markdown-remark';
 import sitemap from '@astrojs/sitemap';
 import UnoCSS from 'unocss/astro';
+import { labelHeadings } from './src/plugins/labelHeadings';
 import { targetBlank } from './src/plugins/targetBlank';
 
 export default defineConfig({
@@ -18,7 +19,10 @@ export default defineConfig({
   },
   markdown: {
     processor: unified({
-      rehypePlugins: [[targetBlank, { domain: 'cintiaromero.com' }]],
+      rehypePlugins: [
+        [targetBlank, { domain: 'cintiaromero.com' }],
+        labelHeadings,
+      ],
     }),
   },
 });

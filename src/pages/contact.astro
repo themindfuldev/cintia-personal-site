@@ -7,20 +7,18 @@ import { Image } from "astro:assets";
 ---
 
 <Layout
-  title='Home'
-  pageTitle='Cintia Romero | Home'
+  title='Contact'
   description="I design inclusive experiences that make people's lives simpler"
 >
   <main class='bg-pink p-6'>
     <MobileSocials />
     <section id='about' class='grid md:grid-cols-8 gap-8 mt-4'>
-      <h2 class='hidden'>About Cintia Romero</h2>
       <div class='lg:col-span-6 md:col-span-5 sm:col-span-8'>
         <Card color="#60a5fa">
           <div class='flex flex-col justify-between items-start gap-4'>
-            <p class='mt-4 outfit text-2xl md:text-5xl lg:text-7xl'>
+            <h1 class='mt-4 outfit text-2xl md:text-5xl lg:text-7xl'>
               Contact me
-            </p>
+            </h1>
             <p class='mt-2 outfit text-xl md:text-2xl lg:text-3xl'>
               Hey, there! If you want to chat about anything, just fill out the form below to reach me. I might take a couple of days to get back to you, but I'll do my best to respond!
             </p>
@@ -49,30 +47,39 @@ import { Image } from "astro:assets";
                 </div>
               </div>
             
+              <p class="mb-4 text-sm leading-6 text-gray-900">All fields are required.</p>
+
               <div class="grid col-span-1 gap-x-6 gap-y-8 sm:grid-cols-6">
                 <div class="sm:col-span-4">
                   <label for="name" class="block text-sm font-medium leading-6 text-gray-900">Your name:</label>
                   <div class="mt-2">
-                    <input id="name" type="text" name="name" required autocomplete="on" class="block w-full rounded-md border-0 px-3 py-1.5 text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 placeholder:text-gray-400 focus:ring-2 focus:ring-inset focus:ring-indigo-600 sm:text-sm sm:leading-6" />
+                    <input id="name" type="text" name="name" required autocomplete="name" class="block w-full rounded-md border-2 border-black px-3 py-1.5 text-gray-900 shadow-sm placeholder:text-gray-400 focus:ring-2 focus:ring-inset focus:ring-indigo-600 sm:text-sm sm:leading-6" />
                   </div>
                 </div>
           
                 <div class="sm:col-span-4">
                   <label for="email" class="block text-sm font-medium leading-6 text-gray-900">Your e-mail address:</label>
                   <div class="mt-2">
-                    <input id="email" type="email" name="email" required autocomplete="on" class="block w-full rounded-md border-0 px-3 py-1.5 text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 placeholder:text-gray-400 focus:ring-2 focus:ring-inset focus:ring-indigo-600 sm:text-sm sm:leading-6" />
+                    <input id="email" type="email" name="email" required autocomplete="email" class="block w-full rounded-md border-2 border-black px-3 py-1.5 text-gray-900 shadow-sm placeholder:text-gray-400 focus:ring-2 focus:ring-inset focus:ring-indigo-600 sm:text-sm sm:leading-6" />
                   </div>
                 </div>
           
                 <div class="col-span-full">
                   <label for="message" class="block text-sm font-medium leading-6 text-gray-900">Your message:</label>
+                  <p id="message-hint" class="text-sm leading-6 text-gray-900">Write at least 50 characters.</p>
                   <div class="mt-2">
-                    <textarea id="message" name="message" required rows="6" minlength="50" class="block w-full rounded-md border-0 px-3 py-1.5 text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 placeholder:text-gray-400 focus:ring-2 focus:ring-inset focus:ring-indigo-600 sm:text-sm sm:leading-6"></textarea>
+                    <textarea id="message" name="message" required rows="6" minlength="50" aria-describedby="message-hint" class="block w-full rounded-md border-2 border-black px-3 py-1.5 text-gray-900 shadow-sm placeholder:text-gray-400 focus:ring-2 focus:ring-inset focus:ring-indigo-600 sm:text-sm sm:leading-6"></textarea>
                   </div>
                 </div>
           
                 <div class="col-span-full">
                   <div class="h-captcha" data-captcha="true"></div>
+                  <script is:inline>
+                    // the regular captcha is too wide for small screens
+                    if (window.innerWidth < 480) {
+                      document.querySelector('.h-captcha').dataset.size = 'compact';
+                    }
+                  </script>
                 </div>
           
                 <div class="col-span-full">
@@ -81,10 +88,12 @@ import { Image } from "astro:assets";
                       <span class="mr-2 i-mdi-email-outline w-6 h-6" /> Send
                     </button>
                   </div>
-                  <div id="sending-message" class="hidden">
-                    <div class="flex">
-                      <span class="mr-2 inline-block"><svg xmlns="http://www.w3.org/2000/svg" width="1.5em" height="1.5em" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-dasharray="16" stroke-dashoffset="16" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3c4.97 0 9 4.03 9 9"><animate fill="freeze" attributeName="stroke-dashoffset" dur="0.2s" values="16;0"/><animateTransform attributeName="transform" dur="1.5s" repeatCount="indefinite" type="rotate" values="0 12 12;360 12 12"/></path></svg></span>
-                      <span> Sending...</span>
+                  <div role="status">
+                    <div id="sending-message" class="hidden">
+                      <div class="flex">
+                        <span class="mr-2 inline-block"><svg xmlns="http://www.w3.org/2000/svg" width="1.5em" height="1.5em" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-dasharray="16" stroke-dashoffset="16" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3c4.97 0 9 4.03 9 9"><animate fill="freeze" attributeName="stroke-dashoffset" dur="0.2s" values="16;0"/><animateTransform attributeName="transform" dur="1.5s" repeatCount="indefinite" type="rotate" values="0 12 12;360 12 12"/></path></svg></span>
+                        <span> Sending...</span>
+                      </div>
                     </div>
                   </div>
                 </div>
@@ -163,6 +172,10 @@ import { Image } from "astro:assets";
           messageElement.classList.remove("hidden");
           submitButton.classList.remove("hidden");
           sendingMessage.classList.add("hidden");
+          // hiding the button while sending drops keyboard focus, so put it back
+          if (document.activeElement === document.body) {
+            submitButton.querySelector('button').focus({ preventScroll: true });
+          }
           setTimeout(() => {
             messageElement.scrollIntoView({ behavior: "smooth", block: "end" });
             messageElement = null;

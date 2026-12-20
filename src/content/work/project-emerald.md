@@ -73,21 +73,146 @@ At Delta Dental we used Sketch and Storybook for documentation. The components w
 
 <br/>
 
-![Loaders components examples showing the determinate and indeterminate loaders.](../../assets/project-emerald-loader.png)
+![Two Delta Dental member account pages. The first has one circular loader in the center for the whole page. The second has a progress bar loader in each of two sections of the page.](../../assets/project-emerald-loader.png)
 
 <small>Loader example</small>
 
 <br/>
 
-![Provider Search website showing skeletons in a loading progress.](../../assets/project-emerald-skeleton.png)
+![Provider Search results page, loaded and loading. While loading, gray skeleton shapes replace the list of dentists and the map.](../../assets/project-emerald-skeleton.png)
 
 <small>Skeleton example</small>
 
 <br/>
 
 You can find the documentation and context regarding the images above by checking the following links: 
-  - <a href="../../project-emerald-loader.pdf" target="_blank" rel="noopener" >Loader</a>
-  - <a href="../../project-emerald-skeleton.pdf" target="_blank" rel="noopener" >Skeleton</a>
+  - <a href="../../project-emerald-loader.pdf" target="_blank" rel="noopener" >Loader (PDF)</a>
+  - <a href="../../project-emerald-skeleton.pdf" target="_blank" rel="noopener" >Skeleton (PDF)</a>
+
+The same content is also available as text:
+
+<details>
+<summary>Text version of the Loader PDF</summary>
+
+Loaders are animated progress indicators to inform users of the status of ongoing progress, recommended to use if the page takes up to 3000ms to load the content.
+
+The loader component appears in a centered position when a web page or its content takes too long to load. Loaders sit on top of a white overlay. The overlay covers the loading content area and fades out when the page is 100% loaded, revealing the content.
+
+Emerald has two design variations for loaders: the progress bar loader and the orbit loader. The designer will recommend the variation.
+
+**Page-level loader**
+
+Use a page-level loader when loading the full content of the page at once. The example shows the Benefits overview page of a member account, with an orbit loader in the center and the message "Please wait while we set things up to you!"
+
+**Loader in sections of the page**
+
+Breaking the load in sections makes the waiting time more pleasant, because the user can see what is being loaded. For consistency, use the same variation when more than 2 sections are loading on the page. Use it:
+
+- If the page has multiple data sources to load (APIs or third party sources), such as a dashboard page.
+- When the page doesn't have a repeated block or pattern layout. For repeated layouts, use a skeleton instead.
+
+The example shows the Plan ahead for a visit page, with progress bar loaders in two sections and the messages "Loading the image" and "Processing your network information".
+
+**Determinate loader**
+
+It displays how long an operation will take. Use it when the APIs or third parties can display a granular progress of the loading activity. Example: inside a section of the page while processing payment, when the API can return the wait time.
+
+**Indeterminate loader**
+
+It doesn't display how long an operation will take. Use it when the progress has an unspecified wait time. Example: page-level content that can't give a time estimate.
+
+**Usage guidelines for loaders**
+
+- Only use a loader when it is necessary. If the page takes less than 3 seconds to load, showing a loading animation isn't relevant.
+- Center-align it inside a parent container, on desktop and mobile.
+- The loader icon will have the attribute aria-label, and it can have aria-live when the content is loaded (for voice accessibility tools).
+- Colors used in all loaders: neutral-3 (BFBFBF) and green-2 (40A828).
+- A customized message is required, 20px below the loader and centered, to minimize the frustration of waiting. The designer will provide the text. It should not exceed one line, in 16px Gotham-Book (400).
+- If the designer doesn't provide a custom text, the standard text will be "Please wait while we set things up to you!"
+
+**Progress bar loader**
+
+Emerald uses the linear progress bar based on Material UI (MUI). Only the visual style changes to match Delta Dental standards and branding. It accepts a value in the range 0-100, which helps screen readers. The animation is linear, from left to right. Check MUI for code implementation, size, animation and responsive behavior.
+
+- **Determinate:** It fills from 0 to 100%, with a percentage indicator 8px to the right of the bar. The bar is 448px wide and the percentage type is 20px.
+- **Indeterminate:** The green indicator is 112px wide, 25% of the fixed 448px track, and the bar is 16px high. It doesn't show a percentage.
+
+**Orbit loader**
+
+The orbit loader is the Emerald replacement for the traditional spinner. It accepts a value in the range 0-100, which helps screen readers. The standard loader is 88px wide and the percentage type is 24px. Resizing is not recommended, but possible if needed to fit the design, following a 4px grid and with a percentage no smaller than 20px.
+
+- **Determinate:** The large gray circle is static. A 24px dot moves clockwise along it, followed by a green line that shows the percentage loaded, and stops at the top when the content loads. The percentage is centered inside the circle. The stroke is 4px.
+- **Indeterminate:** The large gray circle is static. The dot moves clockwise in a loop until the page loads. The stroke is 4px. It doesn't show a green path or a percentage.
+
+**Displaying a check mark**
+
+A variation of the determinate orbit loader replaces the percentage with a check mark when the content is loaded. Use it for a section of the page where the user needs a confirmation status, such as payment progress or a new account submission.
+
+</details>
+
+<details>
+<summary>Text version of the Skeleton PDF</summary>
+
+A skeleton is a version of the page with placeholders for the content you will see. Elements are progressively revealed until the page is fully loaded.
+
+Skeleton screens significantly improve UX by mitigating the frustration of entirely blank screens and giving users an idea of what content will look like before it loads. They're easy to build because they don't require any details about actual content data and only mimic the UI. Skeletons are also referred to as content placeholders, content loaders, and ghost elements.
+
+**Shapes**
+
+- Thin bars represent textual elements.
+- Rectangles and squares represent tiles.
+- Circles represent avatars, icons and logos.
+
+Two page composition examples, for desktop and mobile, combine them: a circle next to two bars at the top, a large rectangle, and several thin bars below it. Developers refer to this documentation to apply the shapes.
+
+**When to use a skeleton**
+
+Only use skeleton states on container-based components like tiles and structured lists, or data-based components like data tables and cards. In most cases, action components (buttons, input fields, checkboxes, toggles) do not need one. Never represent toast notifications, overflow menus, dropdown items, modals, and loaders with skeleton states. Elements inside a modal may have a skeleton state, but the modal itself should not.
+
+- When the layout has repeated blocks or patterns.
+- To give the user an intuition of what is going to be displayed on the page or section.
+- When the design doesn't change its specs after the content loads.
+- When more than 3 elements are loading at the same time.
+- In high-traffic pages, such as the member online account, Provider Search catalog and Shop Experience.
+- When pages or sections are gradually populated with content as it becomes available.
+
+**Design specs**
+
+- The skeleton is just a representation of the page using basic shapes. The simplest is better: a light visual design avoids cognitive load.
+- Shapes are displayed in grayscale and never use color.
+- Background: a 90 degree linear gradient from neutral-4 (#DFDFDF) at 0% to neutral-5 (#F2F2F2) at 100%. Border radius: 4px.
+- The shapes have a pulsing wave effect to indicate they are loading. The color moves from left to right, from neutral-4 to neutral-5. The Emerald skeleton is based on MUI; refer to MUI for the animation.
+
+**Usage guidelines for skeletons**
+
+- The portion of the screen that displays the skeleton is the portion the user can see without scrolling. If the user scrolls and there is still content being loaded, a skeleton will be displayed.
+- The skeleton loads data values and content, not containers.
+- It should always represent the page or section in a recognizable way.
+- Skeletons are responsive and adapt to the screen size.
+- Not all components need to be replaced. Content that loads instantly, static elements and action-based components won't require it.
+- Each loading step adds details to the page until no skeleton shapes are present.
+- Content should replace skeleton shapes immediately when the data is available.
+- Emerald uses a 4px baseline and layout grid to create a scale that provides flexibility.
+
+**Don't**
+
+- Don't combine the shapes, for example adding a circle to a rectangle or subtracting it. The shapes should be a single layer over only the content to be loaded.
+- Don't over-detail the page. The skeleton only gives an idea of what is coming, not a mirror of the design with all its details and nuances.
+
+**Shape dimensions**
+
+Placeholders sit in the same position as on the live screen, following a 4px grid. Textual elements follow the height of the type they replace: the bar is tallest for h1 and gets smaller for h2, h3, h4, h5, body and note text.
+
+**Examples of usage**
+
+- An ID card in the enrollee portal. The skeleton keeps the Delta Dental logo and replaces the name, plan and numbers with gray bars.
+- Provider Search results. The skeleton keeps the header and search fields, and replaces the list of dentists with gray bars and the map with a large gray rectangle. It covers only the part of the screen visible without scrolling.
+
+**Wireframe example**
+
+Skeleton shapes can also be used as placeholders for low-fidelity wireframes, which helps the designer when building primary layouts and concepts. The example shows the member account ID card page next to a gray wireframe of it. This is not a skeleton loader.
+
+</details>
 
 **Disclaimer:** The Emerald design system was an internal resource and private to Delta Dental designers and engineers. Unfortunately I can't share much of it here. Feel free to reach out if you want to learn more about my work on Emerald.
 
@@ -130,7 +255,7 @@ You can find the documentation and context regarding the images above by checkin
 
 <br/>
 
-![Component creating process diagram.](../../assets/project-emerald-component-process.png)
+![Component creation process diagram, with the design and engineering steps listed above. After investigating, engineers may find that a design revision is necessary, which goes back to the concept step.](../../assets/project-emerald-component-process.png)
 
 <br/>
 
@@ -149,7 +274,7 @@ You can find the documentation and context regarding the images above by checkin
 
 <br/>
 
-![UI component lifecycle diagram.](../../assets/project-emerald-component-lifecycle.png)
+![UI component lifecycle diagram, with the steps listed above, from component created to rollout.](../../assets/project-emerald-component-lifecycle.png)
 
 <br/>
 
@@ -159,7 +284,17 @@ One of the core values of Emerald was accessibility. We believed it was everyone
 
 <br/>
 
-![Key roles in ensuring accessibility diagram.](../../assets/project-emerald-accessibility.png)
+![Diagram of the key roles in ensuring accessibility: product management, designer, engineer, accessibility lead, QA and auditing agency. How they connect is described below the image.](../../assets/project-emerald-accessibility.png)
+
+<details>
+<summary>Text version of the key roles diagram</summary>
+
+- Product management receives compliance input from QA and the auditing agency, policy definitions from the accessibility lead, and bug reports from QA.
+- Designers give specifications to engineers.
+- Engineers tell designers what is viable.
+- The accessibility lead trains designers, engineers and QA.
+
+</details>
 
 <br/>
 

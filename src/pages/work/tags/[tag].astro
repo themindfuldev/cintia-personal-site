@@ -42,12 +42,12 @@ const { tag, blogposts } = Astro.props;
 <Layout
   title={`My work: ${tag}`}
   description={`Cintia Romero | All works tagged with ${tag}`}
-  pageTitle={`Cintia Romero | Works tagged with ${tag}`}
 >
   <main class='p-6 bg-purple grid gap-4'>
+    <h1 class='sr-only'>Works tagged with {tag.replace('-', ' ')}</h1>
     <div>
       <Button href='/work/'>&larr; Back to my works</Button>
     </div>
-    <BlogList posts={blogposts} />
+    <BlogList posts={blogposts} headingTag='h2' />
   </main>
 </Layout>

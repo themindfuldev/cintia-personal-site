@@ -40,7 +40,33 @@ Persona example for reference:
 
 <br/>
 
-![Persona graphic showing a Provider profile. ](../../assets/project-provider-search-persona.jpg)
+![Persona graphic showing a Provider profile for Dr. Diallo, a smiling man with glasses, a tweed blazer and a tie. The full text is below the image.](../../assets/project-provider-search-persona.jpg)
+
+<details>
+<summary>Text version of the Dr. Diallo persona</summary>
+
+**The Mediator: Dr. Diallo.** "My patient's time is just as important as mine."
+
+- **About:** Dr. Ivan Diallo lives with his partner and 2 cats in their cozy apartment in the uptown borough of Manhattan. When he's not busy at his office treating patients he loves attending baseball games at the Yankee Stadium, home field to his favorite baseball team, The New York Yankees. He works as a mobile dentist for The Bronx School District #10. Mondays and Tuesdays are spent at the elementary school, Wednesdays and Thursdays are with the middle schoolers, and closing out the week on Fridays with his favorite high school students.
+- **Age:** 43
+- **Occupation:** General dentist
+- **Income:** $185k
+- **Status:** Civil union
+- **Location:** The Bronx, New York
+- **Goals and motivations:**
+  - Provide high-quality services to his patients in less affluent urban immigrant communities
+  - He wants his patient's parents to have the comfort and trust that he's providing the treatment plan for their child
+  - To see his patients grow and develop good dental hygiene behavior
+- **Pain points:**
+  - Dental Practice Management Software printouts and materials are only available in English
+  - He's unable to send his patients home with procedure treatment details in their native language
+  - Constantly fighting with insurance companies to justify procedures that his patients clearly need treatment for that they won't cover
+- **Social media activity, from most to least used:** Facebook, Twitter, LinkedIn, Instagram
+- **Technology insights:** Uses a computer and tablets, is mobile-oriented, emails often, uses Eaglesoft dental software, prefers Facebook, and has an Android phone
+- **Current feelings:** Mostly hopeful, less restless and inactive
+- **Personality:** Progressive, dedicated, honest, humble, gregarious
+
+</details>
 
 <br/>
 

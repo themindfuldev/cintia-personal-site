@@ -211,7 +211,7 @@ I prefer starting out with low-fidelity wireframes to think through the structur
 
 ### Contact us
 
-![Contact us low-fidelity wireframe.](../../assets/project-monument-impact-low-1.png)
+![Contact us low-fidelity wireframe.](../../assets/project-monument-impact-low-3.png)
 
 ---
 
@@ -255,7 +255,7 @@ Here you can see the evolution of a few pages, as how they were before my work, 
 ![Ways of giving page design before Cintia's work.](../../assets/project-monument-impact-ways-of-giving-1.png)
 
 ### Ways of giving (After)
-![Ways of giving page design before Cintia's work.](../../assets/project-monument-impact-ways-of-giving-2.png)
+![Ways of giving page design after Cintia's work.](../../assets/project-monument-impact-ways-of-giving-2.png)
 
 ---
 

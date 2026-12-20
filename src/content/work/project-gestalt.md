@@ -23,7 +23,7 @@ I joined [Gestalt](https://gestalt.pinterest.systems/) (Pinterest's Design Syste
 
 - My work around community advocacy regarding components libraries led to a 37.3% increase in designer sentiment of Gestalt compared to previous years, bringing it up to 95.2%.
 
-![Metrics graphic showing a design sentiment increase of 37.3% compared to 2020.](../../assets/project-gestalt-sentiment.png)
+![Metrics graphic showing Gestalt's designer sentiment at 95.2%, an increase of 37.3% since 2020.](../../assets/project-gestalt-sentiment.png)
 
 <br/>
 
@@ -80,7 +80,7 @@ Below I describe my design process using the "Link" redesign project as an examp
 
 <br/>
 
-![My component design process, steps 1 to 3.](../../assets/project-gestalt-diagram-component-process-01-03.png)
+![Diagram of my component design process, steps 1 to 3: define the need and scope, design and prototype, develop and implement. Between steps 2 and 3 there are two important steps: check accessibility, and platform parity for Android and iOS.](../../assets/project-gestalt-diagram-component-process-01-03.png)
 
 <small>My 6-step component design process, steps 1 to 3.</small>
 
@@ -109,7 +109,7 @@ Below I describe my design process using the "Link" redesign project as an examp
 
 <br/>
 
-![My component design process, steps 4 to 6.](../../assets/project-gestalt-diagram-component-process-04-06.png)
+![Diagram of my component design process, steps 4 to 6: document, gather feedback and iterate, maintain and update.](../../assets/project-gestalt-diagram-component-process-04-06.png)
 
 <small>My 6-step component design process, steps 4 to 6.</small>
 
@@ -128,23 +128,7 @@ Below I describe my design process using the "Link" redesign project as an examp
 
 <br/>
 
-See the [Link documentation](https://gestalt.pinterest.systems/v1/web/link) on its current state: 
-
-<div style="
-  width: 100%;
-  max-width: 767px;
-  height: 70vh;
-  overflow: hidden;
-  border-radius: 4px;
-  outline: 2px solid #efefef;
-">
-<iframe src="https://gestalt.pinterest.systems/v1/web/link" style="
-  width: 100%;
-  height: calc(70vh + 76px);
-  border: 0;
-  margin-top: -76px;
-"></iframe>
-</div>
+See the [Link documentation](https://gestalt.pinterest.systems/v1/web/link) in its current state.
 
 ## More of my work
 

@@ -100,3 +100,15 @@
   border: 1px solid var(--article-border);
   padding: 0.625em 1em;
 }
+
+.article :where(details) {
+  margin: 1em 0;
+  padding: 0.75rem 1rem;
+  border: 2px solid black;
+  border-radius: 0.5rem;
+}
+.article :where(summary) {
+  color: var(--article-strong);
+  font-weight: 500;
+  cursor: pointer;
+}
