@@ -89,7 +89,7 @@ My role as an Accessibility Lead at Pinterest was based on the four pillars belo
 
 ![Accessibility checklist component for designers based on WCAG 2.2 guidelines.](../../assets/project-accessibility-design-a11y-checklist.png)
 
-<small>Accessibility checklist for designers. Check out the [written version here](https://gestalt.pinterest.systems/foundations/accessibility#Design-considerations).</small>
+<small>Accessibility checklist for designers. Check out the [written version here](https://gestalt.pinterest.systems/v1/foundations/accessibility#Design-considerations).</small>
 
 <br/>
 

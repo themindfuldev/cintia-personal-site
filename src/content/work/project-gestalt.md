@@ -149,7 +149,7 @@ See the [Link documentation](https://gestalt.pinterest.systems/v1/web/link) on i
 
 ## More of my work
 
-Besides components, I also worked on the following foundation guidelines and patterns: [Accessibility guidelines](https://gestalt.pinterest.systems/foundations/accessibility), [Brand expression](https://gestalt.pinterest.systems/foundations/brand_expression/guidelines), [Color palette](https://gestalt.pinterest.systems/foundations/color/palette), [Color usage](https://gestalt.pinterest.systems/foundations/color/usage), [Elevation](https://gestalt.pinterest.systems/foundations/elevation), and [Team support](https://gestalt.pinterest.systems/team_support/overview).  
+Besides components, I also worked on the following foundation guidelines and patterns: [Accessibility guidelines](https://gestalt.pinterest.systems/v1/foundations/accessibility), [Brand expression](https://gestalt.pinterest.systems/v1/foundations/brand_expression/guidelines), [Color palette](https://gestalt.pinterest.systems/v1/foundations/color/palette), [Color usage](https://gestalt.pinterest.systems/v1/foundations/color/usage), [Elevation](https://gestalt.pinterest.systems/v1/foundations/elevation), and [Team support](https://gestalt.pinterest.systems/team_support/overview).  
 
 ![Cintia is standing at the Pinterest office, holding a lilac pin-shaped pillow. She is smiling and surrounded by other pillows that form the word "Pins”. ](../../assets/project-gestalt-cintia-romero.jpg)
 
@@ -161,4 +161,4 @@ Besides components, I also worked on the following foundation guidelines and pat
 
 <br/>
 
-You can also learn more about my journey at Pinterest by reading the article: [People behind the product: Cintia Romero](https://www.pinterestcareers.com/life-at-pinterest-blog/inclusion-diversity/people-behind-the-product-cintia-romero-pinterest-product-designer/). 😀
+You can also learn more about my journey at Pinterest by reading the article: [People behind the product: Cintia Romero](https://medium.com/pinterest-studio/people-behind-the-product-c%C3%ADntia-romero-building-a-more-accessible-pinterest-d55e18632788). 😀
