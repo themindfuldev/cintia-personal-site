@@ -14,16 +14,20 @@ const { post } = Astro.props;
 <SummaryCard
   title={post.data.title}
   imgSrc={post.data.imgUrl}
+  imgAlt={post.data.imgAlt}
+  imgFit={post.data.imgFit}
   description={post.data.description}
 >
-  <div class='flex justify-end my-4'>
-    {post.data.live 
-      ? post.data.link 
-        ? <Button href={post.data.link} target="_blank">Check it out &rarr;</Button> 
-        : <Button href={`/work/${post.slug}/`}>Read more &rarr;</Button> 
-      : <button class="brutal-btn" disabled>Coming soon...</button>
-    }
-  </div>
+  {!post.data.hideButton && (
+    <div class='flex justify-end my-4'>
+      {post.data.live 
+        ? post.data.link 
+          ? <Button href={post.data.link} target="_blank">Check it out &rarr;</Button> 
+          : <Button href={`/work/${post.slug}/`}>Read more &rarr;</Button> 
+        : <button class="brutal-btn" disabled>Coming soon...</button>
+      }
+    </div>
+  )}
 
   <div class='hidden sm:inline-block'>
     <p class='poppins mt-2'>tags:</p>

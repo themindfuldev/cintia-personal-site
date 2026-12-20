@@ -8,7 +8,7 @@ tags:
 imgUrl: '../../assets/talk-building-inclusive-design-systems.png'
 description: On Detach Design System Conference (2024), I shared best practices and considerations to build inclusive design systems from the accessibility perspective.
 layout: '../../layouts/BlogPost.astro'
-link: https://www.detach.com.br/palestrantes/cintia-romero
+hideButton: true
 ---
 
 On Detach Design System Conference (2024), I shared best practices and considerations to build inclusive design systems from the accessibility perspective.

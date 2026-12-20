@@ -5,10 +5,12 @@ import { Image } from 'astro:assets';
 interface Props {
   title: string;
   imgSrc: ImageMetadata;
+  imgAlt?: string;
+  imgFit?: 'cover' | 'contain';
   description: string;
 }
 
-const { title, imgSrc, description } = Astro.props;
+const { title, imgSrc, imgAlt = '', imgFit = 'cover', description } = Astro.props;
 ---
 
 <Card color='white'>
@@ -16,10 +18,13 @@ const { title, imgSrc, description } = Astro.props;
   <div class='rounded-lg border-3 border-black my-4 h-56'>
     <Image
       src={imgSrc}
-      alt=""
+      alt={imgAlt}
       width={800}
       height={400}
-      class='rounded h-full w-full object-contain lg:object-cover'
+      class:list={[
+        'rounded h-full w-full object-contain',
+        imgFit === 'cover' && 'lg:object-cover',
+      ]}
     />
   </div>
   <p class='poppins'>{description}</p>
